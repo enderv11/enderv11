@@ -2,7 +2,7 @@
 
 <li>i'm endr
 <li>i can do logos and icons (i'm not that good on UI Design). i sadly can't code :(
-<li>i do have a discord account if you need help on any projects! discord: @enderlightv
+<li>i do have a discord account if you want to contact me on any projects! discord: @enderlightv
 
 # What I'm Working On:
 i'm currently not working on anything in the moment.
