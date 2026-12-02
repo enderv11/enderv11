@@ -1,7 +1,7 @@
 # hey! :D
 
 <li>i'm endr
-<li>i can do logos and icons. (i'm not that good on UI design, so i definitely need to learn more to be better). i sadly can't code :(
+<li>i can do logos and icons. (i'm not that good on UI design, might need to practice more and gain some knowledge about it). i sadly can't code :(
 <li>i do have a discord account if you need help on any projects! discord: @enderlightv
 
 # What I'm Working On:
